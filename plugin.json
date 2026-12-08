@@ -1,0 +1,20 @@
+{
+  "name": "arra-embed-ollama",
+  "version": "0.1.0",
+  "entry": "serve.ts",
+  "description": "Embedding service for arra-oracle: serves the embedder contract over a local Ollama.",
+  "server": { "command": "bun", "args": ["serve.ts"], "healthPath": "/health", "autostart": true },
+  "embedder": { "contract": 1, "models": [{ "name": "bge-m3", "dimensions": 1024 }] },
+  "config": { "ollamaUrl": "http://127.0.0.1:11434", "model": "bge-m3" },
+  "configSchema": {
+    "type": "object",
+    "properties": {
+      "ollamaUrl": { "type": "string" },
+      "model": { "type": "string" },
+      "dimensions": { "type": "integer" },
+      "queryPrefix": { "type": "string" },
+      "passagePrefix": { "type": "string" }
+    },
+    "additionalProperties": false
+  }
+}
