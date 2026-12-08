@@ -66,3 +66,5 @@ just test      # bun test, against a fake Ollama: no network, no model
 just check     # the server file builds
 just serve     # PORT=47901 bun serve.ts
 ```
+
+Versioning: CalVer `yy.m.d-alpha.HMM`, `just calver` to bump.

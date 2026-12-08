@@ -1,6 +1,6 @@
 {
   "name": "arra-embed-ollama",
-  "version": "0.1.0",
+  "version": "26.12.8-alpha.1436",
   "entry": "serve.ts",
   "description": "Embedding service for arra-oracle: serves the embedder contract over a local Ollama.",
   "server": { "command": "bun", "args": ["serve.ts"], "healthPath": "/health", "autostart": true },
